@@ -1,0 +1,266 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background-color: #0b0b0b;
+    color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+/* HEADER */
+.main-header {
+    background: linear-gradient(135deg, #181818, #303030);
+    padding: 35px 20px;
+    border-bottom: 3px solid #777777;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* LOGO TKJ */
+.logo {
+    text-align: center;
+    border: 2px solid #aaaaaa;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+.logo span {
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: white;
+}
+
+.logo p {
+    font-size: 9px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+}
+
+/* HEADER TITLE */
+.header-title {
+    text-align: center;
+}
+
+.header-title h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.header-title p {
+    color: #aaaaaa;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* HEADER LINE */
+.header-line {
+    border: none;
+    height: 1px;
+    background: #555555;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+/* WELCOME SECTION */
+.welcome-section {
+    text-align: center;
+    padding: 45px 20px;
+    background: #171717;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: #999999;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.welcome-section h1 {
+    font-size: 35px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+.welcome-section p {
+    color: #aaaaaa;
+}
+
+/* CONTENT */
+.content-section {
+    background: #171717;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333333;
+    margin-bottom: 35px;
+}
+
+.content-section h2 {
+    margin: 20px 0 10px;
+    color: #ffffff;
+    border-left: 4px solid #888888;
+    padding-left: 12px;
+}
+
+.content-section p {
+    color: #cccccc;
+}
+
+/* HOBBY LIST */
+.hobby-list {
+    padding-left: 30px;
+    color: #cccccc;
+}
+
+.hobby-list li {
+    padding: 5px 0;
+}
+
+/* GALLERY */
+.gallery {
+    text-align: center;
+}
+
+.gallery h2 {
+    margin: 30px 0 15px;
+    font-size: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border: 2px solid #555555;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #151515;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 1px solid #444444;
+}
+
+.main-footer hr {
+    border: none;
+    height: 1px;
+    background: #444444;
+    margin-bottom: 20px;
+}
+
+.main-footer img {
+    border-radius: 50%;
+}
+
+.main-footer p {
+    color: #888888;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-title h1 {
+        font-size: 21px;
+    }
+
+    .welcome-section h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .content-section {
+        padding: 20px;
+    }
+}
+
+/* navigation */
+
+.main-nav {
+    background: #111111;
+    padding: 18px;
+    border-bottom: 1px solid #444444;
+}
+
+.main-nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background: #252525;
+    border: 1px solid #777777;
+    padding: 10px 30px;
+    border-radius: 2px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow:0 5px 15px rgba(255, 255,255,0.2);
+}
+
+.nav-btn:active {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #ffffff;
+
+}
+
+@media screen and (max-width: 600px) {
+    .main-nav ul{
+        gap: 12px
+    }
+
+    .nav-btn {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+}
